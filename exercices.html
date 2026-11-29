@@ -440,6 +440,83 @@
       .lb-lesson-head { break-after: avoid; page-break-after: avoid; margin: 0 0 8px !important; }
       .lb-qes { color: #666 !important; font-size: 9.5pt !important; line-height: 1.3 !important; }
     }
+  /* ===== GRAMÀTICA ===== */
+  .gr-tools { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin: 0.6rem 0 0.4rem; }
+  .gr-tools .lb-search, #grSearch { flex: 1 1 220px; min-width: 0; background: var(--dark2); border: 1px solid #c9a84c40; border-radius: 2rem; color: var(--cream); padding: 0.55rem 1rem; font-family: inherit; font-size: 0.9rem; outline: none; }
+  #grSearch:focus { border-color: var(--gold); }
+  .gr-prog { font-size: 0.75rem; color: #a89060; margin: 2px 0 8px; }
+  .gr-msg { display: none; background: #3d2e10; border: 1px solid var(--gold); color: var(--gold-light); border-radius: 0.6rem; padding: 8px 12px; font-size: 0.85rem; margin: 6px 0; }
+  .gr-idx-item { display: flex; width: 100%; gap: 10px; align-items: center; text-align: left; background: var(--dark2); border: 1px solid #c9a84c25; border-radius: 0.8rem; margin-bottom: 6px; padding: 10px 12px; cursor: pointer; font-family: inherit; color: var(--cream); }
+  .gr-idx-item:hover { border-color: var(--gold); }
+  .gr-idx-txt { flex: 1; display: flex; flex-direction: column; }
+  .gr-idx-es { font-size: 0.76rem; color: #a89060; }
+  .gr-done { color: #4ade80; font-weight: 700; }
+  .gr-arrow { color: var(--gold); font-size: 1.2rem; }
+  .gr-nav { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 6px 0 10px; flex-wrap: wrap; }
+  .gr-card { padding: 1.2rem 1.2rem 1rem; }
+  .gr-topic-head { margin-bottom: 0.8rem; }
+  .gr-body { font-size: 0.95rem; line-height: 1.6; color: var(--cream); }
+  .gr-body p { margin: 0.5rem 0; }
+  .gr-h { font-family: 'Playfair Display', serif; color: var(--gold); font-size: 1.08rem; margin: 1.1rem 0 0.3rem; }
+  .gr-tw { overflow-x: auto; margin: 0.6rem 0; }
+  .gr-table { border-collapse: collapse; width: 100%; font-size: 0.86rem; }
+  .gr-table th { background: #c9a84c25; color: var(--gold-light); text-align: left; font-weight: 500; padding: 6px 8px; border: 1px solid #c9a84c30; }
+  .gr-table td { padding: 6px 8px; border: 1px solid #c9a84c20; vertical-align: top; }
+  .gr-table tr:nth-child(even) td { background: #1a120860; }
+  .gr-ex { list-style: none; margin: 0.5rem 0; padding: 0; }
+  .gr-ex li { padding: 6px 10px; border-left: 3px solid var(--gold); background: #1a120880; margin-bottom: 4px; border-radius: 0 0.4rem 0.4rem 0; }
+  .gr-ca { display: block; color: var(--cream); cursor: pointer; }
+  .gr-ca::after { content: ' 🔊'; font-size: 0.7rem; opacity: 0.45; }
+  .gr-es { display: block; font-size: 0.8rem; color: #a89060; font-style: italic; }
+  .gr-note, .gr-warn { border-radius: 0.6rem; padding: 8px 12px; margin: 0.7rem 0; font-size: 0.88rem; line-height: 1.5; }
+  .gr-note { background: #1a3320; border: 1px solid #27ae6060; color: #c8f7d4; }
+  .gr-warn { background: #2e1a08; border: 1px solid #e6a23c70; color: #f5d9a8; }
+  .gr-quiz { margin-top: 1.2rem; border-top: 1px dashed #c9a84c40; padding-top: 0.8rem; }
+  .gr-quiz-t { font-weight: 600; color: var(--gold); margin-bottom: 6px; }
+  .gr-q { padding: 6px 0; }
+  .gr-q-t { font-size: 0.92rem; margin-bottom: 4px; }
+  .gr-qres { margin-top: 10px; font-size: 0.92rem; color: var(--gold-light); }
+  .gr-qres .lb-btn { margin-left: 8px; }
+  .gr-pn { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 1rem; }
+  .gr-pn .lb-btn { max-width: 48%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .gr-pr-opts { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; font-size: 0.88rem; }
+  .gr-pr-group { background: var(--dark2); border: 1px solid #c9a84c25; border-radius: 0.8rem; padding: 8px 12px; margin: 8px 0; }
+  .gr-pr-gl { display: block; font-weight: 600; color: var(--gold); padding: 4px 0; cursor: pointer; }
+  .gr-pr-item { display: block; padding: 5px 0 5px 20px; font-size: 0.9rem; cursor: pointer; border-top: 1px solid #c9a84c15; }
+  .gr-pr-opts input, .gr-pr-group input { accent-color: var(--gold); width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px; }
+  #grPrint { display: none; }
+  .gr-sel { background: var(--dark2, #2b1f0a); color: var(--cream, #f7f0e0); border: 1px solid #c9a84c60; border-radius: 0.4rem; padding: 3px 6px; font-family: inherit; font-size: 0.85rem; margin-left: 4px; }
+
+  @media print {
+    body.gr-printing > *:not(#grPrint) { display: none !important; }
+    body.gr-printing #grPrint { display: block !important; font-size: 10.5pt; line-height: 1.45; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
+    body.gr-printing #grPrint .gr-tw { margin: 6px 0; }
+    body.gr-printing #grPrint .gr-table { width: 100%; table-layout: auto; }
+    body.gr-printing #grPrint .gr-table td, body.gr-printing #grPrint .gr-table th { padding: 3px 6px; }
+    body.gr-printing #grPrint .gr-ex li { margin-bottom: 3px; }
+    body.gr-printing #grPrint .gr-note, body.gr-printing #grPrint .gr-warn { padding: 5px 9px; margin: 6px 0; }
+    #grPrint .gr-pr-title { font-size: 16pt; font-weight: 700; margin-bottom: 2px; }
+    #grPrint .gr-pr-sub { font-size: 9pt; color: #555 !important; margin-bottom: 10px; border-bottom: 1px solid #999; padding-bottom: 6px; }
+    #grPrint .gr-pr-topic { margin-bottom: 14px; }
+    #grPrint .gr-pr-break { break-before: page; page-break-before: always; }
+    #grPrint .lb-lesson-title { font-size: 14pt; font-weight: 700; }
+    #grPrint .lb-lesson-sub { font-size: 8pt; text-transform: uppercase; letter-spacing: .06em; }
+    #grPrint .lb-lesson-goal { font-style: italic; font-size: 10pt; }
+    #grPrint .gr-topic-head, #grPrint .gr-h { break-after: avoid; page-break-after: avoid; }
+    #grPrint .gr-h { font-size: 11.5pt; margin: 8px 0 3px; }
+    #grPrint .gr-table { font-size: 9.5pt; }
+    #grPrint .gr-table th { background: #eee !important; border: 1px solid #888 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    #grPrint .gr-table td { background: #fff !important; border: 1px solid #aaa !important; }
+    #grPrint .gr-tw, #grPrint .gr-table tr, #grPrint .gr-ex li, #grPrint .gr-note, #grPrint .gr-warn, #grPrint .gr-q { break-inside: avoid; page-break-inside: avoid; }
+    #grPrint .gr-tw { overflow: visible; }
+    #grPrint .gr-ex li { background: #fff !important; border-left: 3px solid #888 !important; padding: 2px 8px; }
+    #grPrint .gr-ca::after { content: ''; }
+    #grPrint .gr-es { color: #555 !important; }
+    #grPrint .gr-note, #grPrint .gr-warn { background: #fff !important; border: 1px solid #888 !important; }
+    #grPrint .gr-quiz { border-top: 1px dashed #888; }
+    #grPrint .gr-pr-sol { break-before: page; page-break-before: always; font-size: 9.5pt; }
+    #grPrint .gr-pr-sol > div { margin: 3px 0; }
+  }
 </style>
 
 </head>
@@ -451,8 +528,13 @@
   <p>Exercices interactifs du cahier · pour hispanophones</p>
 </header>
 
+<nav>
+  <button class="active" data-tab="tab-livre" onclick="showTab('tab-livre')">📗 Cahier</button>
+  <button data-tab="tab-grammaire" onclick="showTab('tab-grammaire')">📐 Grammaire</button>
+</nav>
+
 <main>
-<button id="lbPrintFab" type="button" onclick="lbPrint()" aria-label="Imprimer">🖨️ Imprimer</button>
+<button id="lbPrintFab" type="button" onclick="printFab()" aria-label="Imprimer">🖨️ Imprimer</button>
 
 <div id="tab-livre" class="section active">
   <div class="exercise-label">📗 Le cahier d'exercices</div>
@@ -467,7 +549,23 @@
   <div class="lb-chips" id="lbLessonChips"></div>
   <div id="lbLessonBody"></div>
 </div>
+
+<div id="tab-grammaire" class="section">
+  <div class="exercise-label">📐 Règles de grammaire</div>
+  <p class="lb-intro" style="display:block">Les règles du français expliquées en espagnol, avec des exemples et des questions pour réviser. Cherchez un thème ou ouvrez l'index. Touchez un exemple 🔊 pour l'écouter.</p>
+  <div class="gr-tools">
+    <input id="grSearch" type="search" placeholder="🔍 Chercher : subjonctif, dont, pronombres, causa…" autocomplete="off">
+    <button id="grIndexBtn" class="lb-btn lb-primary" type="button">📑 Index</button>
+    <button id="grPrintBtn" class="lb-btn" type="button">🖨️ Imprimer par thèmes</button>
+  </div>
+  <div class="gr-prog" id="grProg"></div>
+  <div class="gr-msg" id="grMsg"></div>
+  <div id="grIndex"></div>
+  <div id="grPrintPanel" style="display:none"></div>
+  <div id="grTopic" style="display:none"></div>
+</div>
 </main>
+<div id="grPrint"></div>
 
 <script>
 /* ===== CAHIER : exercices du livre de français ===== */
@@ -2364,5 +2462,665 @@
 })();
 </script>
 
+<script>
+/* ===== GRAMMAIRE : règles expliquées, index et impression par thèmes ===== */
+(function () {
+    const T = (head, rows) => '<div class="gr-tw"><table class="gr-table"><thead><tr>' + head.map(h => '<th>' + h + '</th>').join('') +
+        '</tr></thead><tbody>' + rows.map(r => '<tr>' + r.map(c => '<td>' + c + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+    const E = list => '<ul class="gr-ex">' + list.map(([fr, es]) => '<li><span class="gr-ca">' + fr + '</span>' + (es ? '<span class="gr-es">' + es + '</span>' : '') + '</li>').join('') + '</ul>';
+    const R = txt => '<div class="gr-note">💡 <b>Rappel :</b> ' + txt + '</div>';
+    const W = txt => '<div class="gr-warn">⚠️ ' + txt + '</div>';
+    const H = txt => '<h4 class="gr-h">' + txt + '</h4>';
+    const P = txt => '<p>' + txt + '</p>';
+    const GROUPS = [
+        ['orto', '🗣️ Prononciation et orthographe'],
+        ['nom', '🏷️ Noms, adjectifs et déterminants'],
+        ['pron', '👥 Pronoms'],
+        ['verb', '📖 Verbes'],
+        ['frase', '🧩 La phrase'],
+        ['err', '🚫 Pièges pour hispanophones']
+    ];
+
+    const TOPICS = [
+    // ---------------- PRONONCIATION ET ORTHOGRAPHE ----------------
+    { id: 'accents', g: 'orto', t: `Les accents et la cédille`, es: `Los acentos y la cedilla`, k: `accent aigu grave circonflexe trema cedille e ç`,
+      b: P(`En francés los acentos <b>no marcan la sílaba tónica</b> (que siempre es la última). Sirven para cambiar el sonido de la vocal o para distinguir palabras.`) +
+        T([`Accent`, `Dónde`, `Exemples`], [
+            [`<b>é</b> aigu`, `solo sobre la e: sonido [e] cerrado`, `été, café, la réunion`],
+            [`<b>è</b> grave`, `e abierta [ɛ]; à / où para distinguir`, `mère, très ; il a / à ; ou / où`],
+            [`<b>ê</b> circonflexe`, `a menudo recuerda una s antigua (es)`, `fête (fiesta), forêt (floresta), hôpital`],
+            [`<b>ë ï</b> tréma`, `la vocal se pronuncia aparte`, `Noël, naïf, maïs`],
+            [`<b>ç</b> cédille`, `c suena [s] ante a, o, u`, `ça, garçon, reçu, français`]]) +
+        R(`la <b>e</b> sin acento al final de palabra casi nunca se pronuncia: <i>une table, elle aime</i>.`),
+      q: [[`¿Qué indica el acento en francés?`, [`la sílaba tónica`, `el sonido de la vocal o una diferencia de sentido`, `nada`], 1],
+          [`¿Cuál es correcto?`, [`garcon`, `garçon`, `garçón`], 1],
+          [`«Il habite ___ Paris» (preposición):`, [`a`, `à`, `â`], 1]] },
+
+    { id: 'liaison', g: 'orto', t: `Liaison et enchaînement`, es: `Enlace entre palabras`, k: `liaison enchainement vocalique consonantique groupe rythmique accent final`,
+      b: P(`El francés se pronuncia por <b>grupos rítmicos</b>: las palabras se encadenan y el acento cae en la <b>última sílaba del grupo</b>.`) +
+        T([`Fenómeno`, `Qué pasa`, `Exemple`], [
+            [`<b>Liaison</b>`, `una consonante final muda se pronuncia ante vocal`, `nous‿allons [nuzalɔ̃], les‿amis`],
+            [`<b>Enchaînement consonantique</b>`, `la consonante pronunciada se une a la vocal siguiente`, `pour‿un enfant, elle‿arrive`],
+            [`<b>Enchaînement vocalique</b>`, `dos vocales seguidas sin pausa`, `ça‿apaise, il a‿eu`]]) +
+        H(`Liaisons obligatorias`) +
+        E([[`les‿enfants, des‿amis, mon‿ami`, `determinante + nombre`], [`ils‿ont, nous‿avons, on‿a`, `pronombre + verbo`], [`très‿important, chez‿eux, en‿Espagne`, `tras adverbios y preposiciones cortas`]]) +
+        W(`nunca hay liaison después de <b>et</b>: <i>un garçon et | une fille</i>. Y no ante h aspirada: <i>les | héros</i>.`),
+      q: [[`En «nous allons», la s de nous…`, [`no suena`, `suena [z]`, `suena [s]`], 1],
+          [`¿Dónde cae el acento en «C'est un projet formidable»?`, [`en la primera sílaba`, `en la última sílaba del grupo`, `en cada palabra`], 1],
+          [`«un garçon et une fille»: tras «et»…`, [`hay liaison`, `no hay liaison`], 1]] },
+
+    { id: 'nasales', g: 'orto', t: `Les voyelles nasales`, es: `Las vocales nasales`, k: `nasale an en in ain ein on un am em im om son`,
+      b: P(`Una vocal seguida de <b>n</b> o <b>m</b> (sin otra vocal detrás) se pronuncia por la nariz y la n no suena.`) +
+        T([`Son`, `Graphies`, `Exemples`], [
+            [`[ɑ̃]`, `an, am, en, em`, `sans, champ, temps, ensemble`],
+            [`[ɛ̃]`, `in, im, ain, ein, en (tras i, é, y), yn, un`, `vin, important, pain, plein, examen, moyen, brun`],
+            [`[ɔ̃]`, `on, om`, `bon, nom, monde`]]) +
+        P(`Ante <b>p</b> o <b>b</b>, la n se escribe <b>m</b>: <i>embonpoint, impeccable, symbole</i>.`) +
+        W(`si detrás hay una vocal o una doble n/m, ya <b>no</b> es nasal: <i>bon</i> [bɔ̃] / <i>bonne</i> [bɔn]; <i>plein</i> / <i>pleine</i>.`),
+      q: [[`«pain» se pronuncia con el sonido…`, [`[ɑ̃]`, `[ɛ̃]`, `[ɔ̃]`], 1],
+          [`¿Cuál NO tiene vocal nasal?`, [`bon`, `bonne`, `blanc`], 1],
+          [`Se escribe…`, [`inportant`, `important`, `imprtant`], 1]] },
+
+    { id: 'muettes', g: 'orto', t: `Les lettres muettes et l'h`, es: `Letras mudas y la h`, k: `lettre muette finale consonne h muet aspire s t d x prononcer`,
+      b: P(`Muchas letras finales no se pronuncian: <b>-e, -s, -t, -d, -x, -z</b> y la <b>-r</b> de los verbos en -er.`) +
+        E([[`partout, le dos, l'estomac, il parlait, parler`, `t, s, c, ait, r finales mudas`], [`un lit, les amis, deux, le nez`, ``]]) +
+        P(`Pero suelen pronunciarse <b>c, r, f, l</b> finales (recuerda la palabra inglesa <b>CaReFuL</b>): <i>sec, hier, neuf, sel</i>.`) +
+        H(`La h`) +
+        P(`La h nunca suena. La mayoría es <b>muda</b> (hay elisión y liaison: <i>l'homme, les‿hôtels</i>). Algunas son <b>aspiradas</b>: no hay elisión ni liaison: <i>le héros, les | haricots, la honte</i>.`),
+      q: [[`En «parler», la r final…`, [`se pronuncia`, `no se pronuncia`], 1],
+          [`En «hier», la r final…`, [`se pronuncia`, `no se pronuncia`], 0],
+          [`Se dice…`, [`l'héros`, `le héros`], 1]] },
+
+    { id: 'tion', g: 'orto', t: `-tion, -sion, -ssion`, es: `Terminaciones -tion, -sion, -ssion`, k: `tion sion ssion suffixe orthographe sjɔ tjɔ`,
+      b: P(`Las tres terminaciones suenan [sjɔ̃] y todas forman sustantivos <b>femeninos</b>.`) +
+        T([`Terminación`, `Cuándo`, `Exemples`], [
+            [`<b>-tion</b>`, `la más frecuente (la mayoría de -ción)`, `transformation, pollution, émotion`],
+            [`<b>-sion</b>`, `tras l, r, n (en español suele ser -sión)`, `expulsion, excursion, pension`],
+            [`<b>-ssion</b>`, `tras vocal (en español suele ser -sión)`, `discussion, émission, compassion`]]) +
+        W(`tras <b>s</b> o <b>x</b>, -tion suena [tjɔ̃]: <i>question, suggestion, digestion</i>. Y en los verbos: <i>nous partions</i> [tjɔ̃].`),
+      q: [[`Se escribe…`, [`discution`, `discussion`, `discusion`], 1],
+          [`Las palabras en -tion son…`, [`masculinas`, `femeninas`], 1],
+          [`«question» se pronuncia…`, [`[kɛsjɔ̃]`, `[kɛstjɔ̃]`], 1]] },
+
+    // ---------------- NOMS, ADJECTIFS, DÉTERMINANTS ----------------
+    { id: 'genre', g: 'nom', t: `Le genre des noms`, es: `El género de los nombres`, k: `genre masculin feminin terminaison age ment te tion`,
+      b: P(`Algunas terminaciones ayudan a saber el género:`) +
+        T([`Masculin`, `Féminin`], [
+            [`-age : le voyage, le fromage (¡pero la page, la plage, l'image!)`, `-tion, -sion : la question, la télévision`],
+            [`-ment : le gouvernement, le moment`, `-té : la liberté, la beauté, la société`],
+            [`-isme : le tourisme`, `-ure : la culture, la nature`],
+            [`-eau : le bateau (¡pero l'eau, la peau!)`, `-ette, -ance, -ence : la baguette, la chance`]]) +
+        H(`Distinto género que en español`) +
+        E([[`le lait, le nez, le sang, le miel, le beurre`, `la leche, la nariz… son masculinos`], [`la mer, la dent, la fleur, la couleur, l'équipe (f)`, `el mar, el diente… son femeninos`], [`le / la tour, le / la livre`, `cambia el sentido: torre/vuelta, libro/libra`]]),
+      q: [[`«voyage» es…`, [`masculino`, `femenino`], 0],
+          [`«la ___ est rouge» (el color):`, [`le couleur`, `la couleur`], 1],
+          [`«liberté» es…`, [`masculino`, `femenino`], 1]] },
+
+    { id: 'pluriel', g: 'nom', t: `Le pluriel et le féminin des adjectifs`, es: `Plural y femenino`, k: `pluriel al aux eau eaux feminin adjectif beau bel nouvel vieil`,
+      b: T([`Règle`, `Exemples`], [
+            [`plural general: <b>+ s</b> (no se pronuncia)`, `un ami → des amis`],
+            [`-al → <b>-aux</b>`, `un journal → des journaux ; national → nationaux`],
+            [`-eau, -eu → <b>+ x</b>`, `un bateau → des bateaux ; un jeu → des jeux`],
+            [`-s, -x, -z no cambian`, `un prix → des prix`]]) +
+        H(`El femenino de los adjetivos`) +
+        T([`Masc.`, `Fém.`, `Exemples`], [[`+ e`, ``, `grand → grande`], [`-eux`, `-euse`, `heureux → heureuse`], [`-if`, `-ive`, `actif → active`], [`-en, -on, -el`, `-enne, -onne, -elle`, `ancien → ancienne, bon → bonne`], [`-er`, `-ère`, `cher → chère`]]) +
+        W(`<b>beau, nouveau, vieux</b> tienen forma especial ante vocal: <i>un bel homme, un nouvel ami, un vieil hôtel</i>.`),
+      q: [[`Plural de «journal»:`, [`journals`, `journaux`, `journeaux`], 1],
+          [`Femenino de «heureux»:`, [`heureuse`, `heureuxe`, `heureusse`], 0],
+          [`«un ___ appartement»:`, [`beau`, `bel`, `belle`], 1]] },
+
+    { id: 'partitifs', g: 'nom', t: `Articles et partitifs`, es: `Artículos y partitivos (du, de la, des)`, k: `article partitif du de la des de negation quantite`,
+      b: P(`Para una cantidad indeterminada (en español sin artículo) se usa el <b>partitivo</b>:`) +
+        T([`Masc.`, `Fém.`, `Ante vocal`, `Plural`], [[`<b>du</b> pain`, `<b>de la</b> viande`, `<b>de l'</b>eau`, `<b>des</b> légumes`]]) +
+        E([[`Je mange du pain et je bois de l'eau.`, `Como pan y bebo agua.`]]) +
+        H(`Se convierte en «de»`) +
+        E([[`Je ne mange pas de viande.`, `tras una negación`], [`beaucoup de légumes, un kilo de pommes, trop de bruit`, `tras una cantidad`]]) +
+        W(`con los verbos de gusto se usa el artículo definido: <i>J'aime <b>le</b> café</i>, pero <i>Je bois <b>du</b> café</i>.`),
+      q: [[`«Je bois ___ eau.»`, [`du`, `de la`, `de l'`], 2],
+          [`«Il n'y a pas ___ pain.»`, [`du`, `de`, `le`], 1],
+          [`«J'adore ___ chocolat.»`, [`le`, `du`, `de`], 0]] },
+
+    { id: 'adverbes', g: 'nom', t: `Les adverbes en -ment`, es: `Adverbios en -ment`, k: `adverbe ment emment amment facilement patiemment`,
+      b: T([`Adjectif`, `Règle`, `Adverbe`], [
+            [`facile, rapide`, `termina en vocal: + ment`, `facilement, rapidement`],
+            [`lent, heureux`, `femenino + ment`, `lentement, heureusement`],
+            [`patient, fréquent`, `-ent → <b>-emment</b>`, `patiemment, fréquemment`],
+            [`constant, courant`, `-ant → <b>-amment</b>`, `constamment, couramment`]]) +
+        P(`-emment y -amment se pronuncian igual: [amɑ̃].`) +
+        W(`irregulares: <i>gentil → gentiment, bref → brièvement, précis → précisément, énorme → énormément</i>. Y <b>bien, mal, mieux, vite</b> no llevan -ment.`),
+      q: [[`Adverbio de «patient»:`, [`patientement`, `patiemment`, `patiamment`], 1],
+          [`Adverbio de «courant»:`, [`couramment`, `couremment`, `courantement`], 0],
+          [`Adverbio de «gentil»:`, [`gentilement`, `gentiment`], 1]] },
+
+    { id: 'comparaison', g: 'nom', t: `Comparer`, es: `Comparativos, superlativos y comparación`, k: `comparatif superlatif plus moins aussi autant meilleur mieux on dirait ressembler comme`,
+      b: T([`Comparer…`, `Structure`, `Exemple`], [
+            [`un adjectif / adverbe`, `plus / moins / <b>aussi</b> + adj. + que`, `Il est aussi grand que moi.`],
+            [`un nom`, `plus de / moins de / <b>autant de</b> + nom + que`, `Il a autant de livres que toi.`],
+            [`un verbe`, `verbe + plus / moins / <b>autant</b> que`, `Il travaille autant que moi.`]]) +
+        W(`<b>bon → meilleur</b> (adjetivo) y <b>bien → mieux</b> (adverbio): <i>Ce gâteau est meilleur. Il chante mieux.</i>`) +
+        H(`Superlativo`) +
+        E([[`C'est le film le plus émouvant que j'aie vu.`, `el + plus/moins + adj. (+ subjuntivo)`], [`C'est la meilleure chanteuse.`, ``]]) +
+        H(`Otras formas de comparar`) +
+        E([[`On dirait une photo ! / On dirait qu'ils improvisent.`, `parece…`], [`Il ressemble à son père. Ce tableau est semblable à une photo.`, `se parece a…`]]),
+      q: [[`«Ce restaurant est ___ que l'autre» (bon):`, [`plus bon`, `meilleur`, `mieux`], 1],
+          [`«Il a ___ de travail que moi»:`, [`aussi`, `autant`, `aussi de`], 1],
+          [`«Elle danse ___ que sa sœur» (bien):`, [`meilleur`, `mieux`], 1]] },
+
+    { id: 'indefinis', g: 'nom', t: `Les indéfinis`, es: `Indefinidos: aucun, personne, chacun, n'importe…`, k: `indefini aucun personne rien chacun chaque certains plusieurs tout tous n'importe quoi qui`,
+      b: T([`Indéfini`, `Sentido`, `Exemple`], [
+            [`<b>chaque</b> + nom / <b>chacun(e)</b>`, `cada / cada uno`, `Chaque enfant a un jouet. Chacun a un jouet.`],
+            [`<b>certains, plusieurs, d'autres</b>`, `algunos, varios, otros`, `Certains aiment, d'autres non.`],
+            [`<b>tout, toute, tous, toutes</b>`, `todo(s)`, `Tous les enfants ; toutes les filles`],
+            [`<b>aucun(e)… ne</b>`, `ningún / ninguno`, `Je n'en connais aucun. Aucun garçon ne veut…`],
+            [`<b>personne… ne / ne… personne</b>`, `nadie`, `Personne ne joue. Je ne vois personne.`],
+            [`<b>rien… ne / ne… rien</b>`, `nada`, `Rien ne marche. Je ne fais rien.`]]) +
+        H(`n'importe…`) +
+        E([[`n'importe quoi / qui / où / quand / comment`, `cualquier cosa, cualquiera, en cualquier sitio…`], [`n'importe quel pion, n'importe quelle case`, `cualquier + nombre (concuerda)`]]) +
+        W(`<b>aucun</b> casi siempre va en singular, y con <b>ne</b> pero sin <b>pas</b>: <i>Aucune carte n'est spéciale.</i>`),
+      q: [[`«Non, ___ ne l'a achetée.» (nadie)`, [`rien`, `personne`, `aucun`], 1],
+          [`«Il fait vraiment ___ !» (tonterías)`, [`n'importe quoi`, `n'importe qui`, `n'importe quand`], 0],
+          [`«___ enfant voudrait deux jouets.»`, [`Chaque`, `Chacun`, `Tous`], 0]] },
+
+    // ---------------- PRONOMS ----------------
+    { id: 'cod-coi', g: 'pron', t: `Pronoms COD et COI`, es: `Pronombres complemento directo e indirecto`, k: `cod coi le la les lui leur me te nous vous complement`,
+      b: T([`Personne`, `COD (lo, la)`, `COI (le)`], [[`je`, `me (m')`, `me (m')`], [`tu`, `te (t')`, `te (t')`], [`il / elle`, `<b>le / la (l')</b>`, `<b>lui</b>`], [`nous / vous`, `nous / vous`, `nous / vous`], [`ils / elles`, `<b>les</b>`, `<b>leur</b>`]]) +
+        E([[`Je vois Marie. → Je la vois.`, `COD: verbo sin preposición`], [`Je parle à Marie. → Je lui parle.`, `COI: verbo + à + persona`], [`Je téléphone à mes parents. → Je leur téléphone.`, `leur nunca lleva s aquí`]]) +
+        P(`El pronombre va <b>delante del verbo conjugado</b>, o delante del infinitivo: <i>Je vais <b>le</b> voir.</i> En pasado: <i>Je l'ai vue</i> (el participio concuerda con el COD que va delante).`) +
+        W(`cuidado con los verbos que cambian respecto al español: <i>aider quelqu'un</i> (COD: je l'aide), <i>téléphoner à</i> (COI: je lui téléphone).`),
+      q: [[`«Je parle à mes amis.» → «Je ___ parle.»`, [`les`, `leur`, `leurs`], 1],
+          [`«Tu connais Paul ?» → «Oui, je ___ connais.»`, [`le`, `lui`, `leur`], 0],
+          [`«J'ai vu Anne.» → «Je l'ai ___.»`, [`vu`, `vue`, `vus`], 1]] },
+
+    { id: 'y-en', g: 'pron', t: `Les pronoms y et en`, es: `Los pronombres y, en`, k: `y en lieu quantite de a pronom`,
+      b: T([`Pronom`, `Remplace`, `Exemple`], [
+            [`<b>en</b>`, `de + cosa / lugar de donde se viene`, `Tu parles de ton travail ? Oui, j'en parle. Je reviens de Paris → j'en reviens.`],
+            [`<b>en</b>`, `una cantidad (du, des, un, beaucoup de…)`, `Tu as des enfants ? Oui, j'en ai deux.`],
+            [`<b>y</b>`, `à + cosa`, `Tu penses à ton examen ? Oui, j'y pense.`],
+            [`<b>y</b>`, `un lugar (à, en, dans, chez…)`, `Tu vas à Lyon ? Oui, j'y vais.`]]) +
+        W(`con <b>personas</b> no se usa y: <i>Je pense à Marie → Je pense <b>à elle</b></i>. Con en + persona se prefiere <i>de lui / d'elle</i>.`) +
+        R(`con cantidades, el número se repite al final: <i>J'en ai <b>deux</b>. Il en reste <b>beaucoup</b>.</i>`),
+      q: [[`«Tu vas au Comedy Club ?» «Oui, j'___ vais.»`, [`en`, `y`, `le`], 1],
+          [`«Il reste des cartes ?» «Oui, il ___ reste trois.»`, [`y`, `en`, `les`], 1],
+          [`«Tu as besoin de ce livre ?» «Oui, j'___ ai besoin.»`, [`en`, `y`], 0]] },
+
+    { id: 'doubles', g: 'pron', t: `Les doubles pronoms`, es: `Dos pronombres juntos`, k: `double pronom le lui la leur me le y en imperatif ordre`,
+      b: P(`Cuando hay dos pronombres, siguen este orden delante del verbo:`) +
+        T([`1`, `2`, `3`, `4`, `5`], [[`me, te, se, nous, vous`, `le, la, les`, `lui, leur`, `y`, `en`]]) +
+        E([[`Il me le donne.`, `me lo da`], [`Je la leur explique.`, `se la explico (a ellos)`], [`Elle lui en a envoyé quatre.`, `le ha enviado cuatro`], [`Ils les y apportent.`, `los llevan allí`]]) +
+        H(`En el imperativo afirmativo`) +
+        P(`Van <b>detrás</b> del verbo, con guiones, y el orden es <b>COD + COI</b>; me/te se convierten en <b>moi/toi</b>:`) +
+        E([[`Offrez-les-leur ! Donne-le-moi !`, ``], [`Ne me le donne pas !`, `en negativo vuelve el orden normal`], [`Libère-t'en ! Donne-m'en !`, `ante en: m', t'`]]) +
+        W(`en español «se lo» → en francés <b>le lui / le leur</b>: <i>Je <b>le lui</b> dis</i> (se lo digo).`),
+      q: [[`«J'explique la situation à mes amis.» → «Je ___ explique.»`, [`leur la`, `la leur`, `les leur`], 1],
+          [`«Rends les clés à ton ex !» → «___ !»`, [`Rends-les-lui`, `Rends-lui-les`, `Les lui rends`], 0],
+          [`«Il me donne des conseils.» → «Il ___ donne.»`, [`m'en`, `en me`, `me les`], 0]] },
+
+    { id: 'neutre-le', g: 'pron', t: `Le pronom neutre le`, es: `El pronombre neutro «le» (lo)`, k: `pronom neutre le l' proposition adjectif lo`,
+      b: P(`<b>le</b> (l') puede sustituir una <b>idea entera</b>, una frase o un adjetivo, como el «lo» español. No concuerda nunca.`) +
+        E([[`Elle a promis qu'elle viendrait. → Elle l'a promis.`, `lo ha prometido`], [`Son premier roman est réussi, le deuxième l'est moins.`, `= est moins réussi`], [`Tu es fatiguée ? — Oui, je le suis.`, `lo estoy (no «je la suis»)`], [`Je le savais ! / Je l'espère.`, `lo sabía / eso espero`]]) +
+        W(`no se usa con un nombre ni con un lugar: <i>Tu as lu le rapport ? → Je l'ai lu</i> (aquí «le» es COD normal); <i>Il habite à Paris → Il y habite</i>.`),
+      q: [[`«Tu es contente ?» «Oui, je ___ suis.»`, [`la`, `le`, `en`], 1],
+          [`«Il pleuvra demain ?» «Je ne ___ crois pas.»`, [`le`, `la`, `y`], 0],
+          [`«Elle est fatiguée, mais lui ne ___ est pas.»`, [`l'`, `y`, `en`], 0]] },
+
+    { id: 'relatifs', g: 'pron', t: `Les pronoms relatifs`, es: `Que, quien, cuyo, donde: qui, que, dont, où`, k: `relatif qui que dont ou lequel laquelle duquel auquel`,
+      b: T([`Relatif`, `Función`, `Exemple`], [
+            [`<b>qui</b>`, `sujeto (detrás va el verbo)`, `Le garçon qui parle est mon frère.`],
+            [`<b>que (qu')</b>`, `COD (detrás va otro sujeto)`, `Le livre que je lis est génial.`],
+            [`<b>dont</b>`, `sustituye a <b>de</b> + algo`, `Le film dont je parle… (parler de) ; l'ami dont le père est maire (cuyo)`],
+            [`<b>où</b>`, `lugar y tiempo`, `la ville où j'habite ; le jour où je l'ai vu`],
+            [`<b>lequel, laquelle…</b>`, `tras preposición`, `la table sur laquelle… ; le projet auquel je pense`]]) +
+        W(`«el día que…» se dice <b>le jour où</b>, nunca «le jour que». Y <i>qui</i> nunca se apostrofa: <i>qui arrive</i>.`),
+      q: [[`«C'est l'appli ___ j'ai besoin.»`, [`que`, `dont`, `où`], 1],
+          [`«Le jour ___ je suis arrivé, il pleuvait.»`, [`que`, `où`, `dont`], 1],
+          [`«La femme ___ chante est ma voisine.»`, [`qui`, `que`, `dont`], 0]] },
+
+    { id: 'relief', g: 'pron', t: `La mise en relief`, es: `Poner de relieve: c'est… qui, ce qui… c'est`, k: `mise en relief c'est qui que ce qui ce que ce dont c'est ce sont`,
+      b: P(`Para destacar un elemento de la frase:`) +
+        T([`Structure`, `Exemple`], [
+            [`<b>C'est … qui</b> (sujeto)`, `C'est cet article qui a provoqué le débat.`],
+            [`<b>C'est … que</b> (complemento)`, `C'est cet atelier que nous avons découvert.`],
+            [`<b>Ce qui …, c'est</b>`, `Ce qui m'agace, c'est de faire des fautes.`],
+            [`<b>Ce que …, c'est</b>`, `Ce que j'apprécie, c'est la francophonie.`],
+            [`<b>Ce dont …, c'est</b> (verbo + de)`, `Ce dont elle a envie, c'est d'enrichir son lexique.`],
+            [`Pronombre de recuperación`, `Le dernier spectacle de Tania, je l'adore !`]]) +
+        R(`ante un plural se usa <b>ce sont</b>: <i>Ce qui complique, <b>ce sont</b> les accents régionaux.</i>`),
+      q: [[`«___ j'ai besoin, c'est de vacances.»`, [`Ce que`, `Ce dont`, `Ce qui`], 1],
+          [`«___ me plaît, c'est la musique.»`, [`Ce qui`, `Ce que`, `Ce dont`], 0],
+          [`«Ce que j'aime, ___ les expressions idiomatiques.»`, [`c'est`, `ce sont`], 1]] },
+
+    // ---------------- VERBES ----------------
+    { id: 'passe-compose', g: 'verb', t: `Le passé composé`, es: `El pretérito (passé composé)`, k: `passe compose etre avoir accord participe auxiliaire`,
+      b: P(`Auxiliar <b>avoir</b> o <b>être</b> + participio. Es el tiempo de las acciones acabadas (equivale a «comí» y a «he comido»).`) +
+        H(`Con être`) +
+        P(`Los verbos de movimiento/cambio de estado (<i>aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir, revenir…</i>) y <b>todos los pronominales</b>.`) +
+        E([[`Elle est partie. Ils sont arrivés.`, `el participio concuerda con el sujeto`], [`Nous nous sommes levés tôt.`, ``]]) +
+        H(`Con avoir`) +
+        E([[`J'ai mangé. Elles ont fini.`, `no concuerda con el sujeto…`], [`Les photos ? Je les ai vues.`, `…pero sí con el COD si va delante`], [`La carte que tu as écrite.`, ``]]) +
+        W(`participios irregulares: <i>fait, pris, mis, dit, écrit, vu, lu, eu, été, su, pu, voulu, venu, ouvert</i>.`),
+      q: [[`«Elle ___ arrivée hier.»`, [`a`, `est`], 1],
+          [`«Les lettres que j'ai ___.»`, [`écrit`, `écrites`, `écris`], 1],
+          [`«Ils se sont ___ à 7 h.» (lever)`, [`levé`, `levés`, `lever`], 1]] },
+
+    { id: 'temps-passe', g: 'verb', t: `Imparfait, passé composé, plus-que-parfait`, es: `Los tiempos del pasado`, k: `imparfait passe compose plus que parfait recit description`,
+      b: T([`Temps`, `Uso`, `Exemple`], [
+            [`<b>Imparfait</b>`, `descripción, costumbre, acción en curso`, `Quand j'avais 12 ans, on faisait de la natation.`],
+            [`<b>Passé composé</b>`, `acción puntual y acabada, que hace avanzar la historia`, `Un jour, le prof nous a donné un ballon.`],
+            [`<b>Plus-que-parfait</b>`, `acción anterior a otra pasada`, `On était fatigués parce qu'on avait nagé.`]]) +
+        H(`Formación`) +
+        E([[`Imparfait: raíz de «nous» + -ais, -ait, -ions, -iez, -aient`, `nous parlons → je parlais (única excepción: être → j'étais)`], [`Plus-que-parfait: avoir/être en imparfait + participio`, `j'avais fini, elle était partie`]]) +
+        R(`en la pronunciación, <i>j'ai mangé</i> termina en [e] cerrada y <i>je mangeais</i> en [ɛ] abierta.`),
+      q: [[`«Quand j'étais petit, je ___ au foot.»`, [`ai joué`, `jouais`, `avais joué`], 1],
+          [`«Soudain, le téléphone ___.»`, [`sonnait`, `a sonné`], 1],
+          [`«Elle a raté le train parce qu'elle ___ trop tard.»`, [`s'était levée`, `se levait`, `s'est levée`], 0]] },
+
+    { id: 'passe-simple', g: 'verb', t: `Le passé simple`, es: `El pretérito literario`, k: `passe simple litterature recit conte il fut il eut`,
+      b: P(`Es el pasado de la <b>literatura y los cuentos</b> (equivale al indefinido español). No se usa al hablar; basta con <b>reconocerlo</b>, sobre todo en 3ª persona.`) +
+        T([`Groupe`, `Terminaisons`, `Exemple`], [
+            [`-er`, `-ai, -as, -a, -âmes, -âtes, -èrent`, `il parla, ils parlèrent`],
+            [`-ir, -re (mayoría)`, `-is, -is, -it, -îmes, -îtes, -irent`, `il finit, il prit, il fit, ils prirent`],
+            [`otros (-oir…)`, `-us, -us, -ut, -ûmes, -ûtes, -urent`, `il eut, il fut, il sut, il voulut`]]) +
+        E([[`il fut (être), il eut (avoir), il vint (venir), il tint (tenir)`, `los más frecuentes`], [`Arthur revint en Bretagne et défia Lancelot.`, ``]]) +
+        R(`igual que en el relato con passé composé: descripción en <b>imparfait</b> + acciones en <b>passé simple</b>.`),
+      q: [[`«il fut» es el verbo…`, [`faire`, `être`, `falloir`], 1],
+          [`«elles prirent» es el verbo…`, [`prier`, `prendre`, `priver`], 1],
+          [`Passé simple de «ils attaquent»:`, [`ils attaquèrent`, `ils attaquirent`, `ils attaquaient`], 0]] },
+
+    { id: 'futur', g: 'verb', t: `Futur simple et futur antérieur`, es: `Futuro simple y futuro perfecto`, k: `futur simple anterieur quand des que aussitot que une fois que`,
+      b: P(`<b>Futur simple</b>: infinitivo + <i>-ai, -as, -a, -ons, -ez, -ont</i> (los en -re pierden la e: <i>prendre → je prendrai</i>).`) +
+        E([[`être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai`, `irregulares`], [`venir → je viendrai, pouvoir → je pourrai, voir → je verrai, vouloir → je voudrai`, ``]]) +
+        H(`Futur antérieur`) +
+        P(`<b>avoir/être en futuro + participio</b>: una acción futura que estará terminada antes que otra.`) +
+        E([[`Quand tu auras fini, tu voudras recommencer.`, `cuando hayas terminado…`], [`D'ici 2050, on aura inventé des vêtements qui refroidissent.`, `para 2050 habrán inventado…`]]) +
+        W(`tras <b>quand, dès que, aussitôt que, une fois que</b> el francés usa <b>futuro</b>, no presente ni subjuntivo: <i>Quand j'<b>aurai</b> le temps</i> (cuando tenga tiempo).`),
+      q: [[`«Quand tu ___ grand, tu comprendras.»`, [`es`, `seras`, `sois`], 1],
+          [`Futuro de «aller» (je):`, [`j'allerai`, `j'irai`, `j'irais`], 1],
+          [`«Dès que les terrains ___, on jouera en 3D.»`, [`auront évolué`, `évoluent`, `évoluaient`], 0]] },
+
+    { id: 'conditionnel', g: 'verb', t: `Le conditionnel et l'hypothèse avec si`, es: `Condicional y frases con si`, k: `conditionnel present passe si hypothese aurais pu aurait du regret`,
+      b: P(`<b>Conditionnel présent</b>: raíz del futuro + terminaciones del imparfait (<i>-ais, -ait, -ions…</i>): <i>je voudrais, on pourrait, il faudrait</i>.`) +
+        P(`<b>Conditionnel passé</b>: <i>avoir/être</i> en condicional + participio: <i>j'aurais aimé, elle serait venue</i>. Sirve para el reproche y el arrepentimiento: <i>Tu aurais pu me prévenir !</i>`) +
+        T([`Si + …`, `Proposition principale`, `Exemple`], [
+            [`si + <b>présent</b>`, `présent / futur / impératif`, `Si tu veux, on ira au cinéma.`],
+            [`si + <b>imparfait</b>`, `conditionnel présent`, `Si j'avais le temps, je voyagerais.`],
+            [`si + <b>plus-que-parfait</b>`, `conditionnel passé`, `S'il s'était entraîné, il aurait été champion.`]]) +
+        W(`¡nunca condicional ni subjuntivo después de <b>si</b>! <i>Si j'avais</i> (si tuviera), no «si j'aurais».`),
+      q: [[`«Si j'___ riche, j'achèterais une maison.»`, [`étais`, `serais`, `sois`], 0],
+          [`«Si tu m'avais écouté, ça ___ mieux.»`, [`se serait passé`, `se passerait`, `s'était passé`], 0],
+          [`«Tu ___ me prévenir !» (reproche)`, [`aurais pu`, `pourras`, `avais pu`], 0]] },
+
+    { id: 'subjonctif', g: 'verb', t: `Le subjonctif présent`, es: `El subjuntivo`, k: `subjonctif que il faut que pour que bien que vouloir que emotion`,
+      b: P(`Formación: raíz de <b>ils</b> (presente) + <i>-e, -es, -e, -ions, -iez, -ent</i>: <i>ils finissent → que je finisse</i>.`) +
+        E([[`être → que je sois, avoir → que j'aie, aller → que j'aille, faire → que je fasse`, `irregulares`], [`pouvoir → que je puisse, savoir → que je sache, vouloir → que je veuille`, ``]]) +
+        H(`¿Cuándo se usa?`) +
+        T([`Après…`, `Exemple`], [
+            [`obligación: il faut que, il est nécessaire que`, `Il faut que nous prenions le train.`],
+            [`deseo, voluntad: vouloir que, souhaiter que`, `Je veux que tu viennes.`],
+            [`sentimiento: être content que, regretter que, ça m'énerve que`, `Je suis content que tu sois là.`],
+            [`duda: douter que, je ne pense pas que`, `Je ne pense pas qu'il ait raison.`],
+            [`conjunciones: pour que, afin que, bien que, à condition que, avant que`, `Bien qu'il pleuve, on sort.`]]) +
+        W(`si el sujeto es el mismo, se usa el <b>infinitivo</b>: <i>Je veux partir</i> (no «je veux que je parte»). Y tras <b>espérer que</b> y <b>penser que</b> (afirmativo) va indicativo.`),
+      q: [[`«Il faut que tu ___ tes devoirs.»`, [`fais`, `fasses`, `feras`], 1],
+          [`«J'espère qu'il ___ beau demain.»`, [`fera`, `fasse`], 0],
+          [`«Bien qu'il ___ tard, on reste.»`, [`est`, `soit`, `sera`], 1]] },
+
+    { id: 'subj-passe', g: 'verb', t: `Le subjonctif passé`, es: `Subjuntivo pasado (haya hecho)`, k: `subjonctif passe aie ait ayons sois soit`,
+      b: P(`<b>avoir/être en subjuntivo + participio</b>. Expresa una acción ya pasada después de una expresión que exige subjuntivo.`) +
+        T([`avoir`, `être`], [[`que j'aie fini`, `que je sois parti(e)`], [`que tu aies fini`, `que tu sois parti(e)`], [`qu'il ait fini`, `qu'il soit parti`], [`que nous ayons fini`, `que nous soyons parti(e)s`], [`qu'ils aient fini`, `qu'ils soient partis`]]) +
+        E([[`Je suis désolé que ma blague t'ait blessé.`, `que mi broma te haya herido`], [`Je regrette qu'elles ne soient pas venues.`, `que no hayan venido`], [`Ça me fait plaisir que tu aies aimé le spectacle.`, ``]]),
+      q: [[`«Je suis contente que tu ___ réussi.»`, [`as`, `aies`, `aie`], 1],
+          [`«Je regrette qu'il ___ parti si tôt.»`, [`soit`, `ait`, `est`], 0],
+          [`«Bien que j'___ ri, ça m'a blessé.»`, [`ai`, `aie`, `ais`], 1]] },
+
+    { id: 'passif', g: 'verb', t: `La voix passive`, es: `La voz pasiva, se faire / se laisser`, k: `passif voix passive etre par se faire se laisser pronominal sens passif`,
+      b: P(`<b>être</b> (en el tiempo del verbo activo) + participio que concuerda con el sujeto; el agente va con <b>par</b>.`) +
+        E([[`L'IA a généré des portraits. → Des portraits ont été générés par l'IA.`, ``], [`On critique ce manque. → Ce manque est critiqué.`, ``]]) +
+        H(`Pronominal con sentido pasivo`) +
+        E([[`Ça se dit, mais ça ne s'écrit pas.`, `se dice, no se escribe`], [`Le short se porte court cet été.`, `= on porte le short court`]]) +
+        H(`Se faire / se laisser + infinitivo`) +
+        E([[`Elle s'est fait couper les cheveux.`, `se ha cortado el pelo (otra persona lo hace)`], [`Je me suis laissé séduire.`, `me he dejado seducir`]]) +
+        W(`con infinitivo detrás, <b>fait</b> y <b>laissé</b> no concuerdan: <i>Elle s'est <b>fait</b> opérer.</i>`),
+      q: [[`«Les photos ___ par des milliers d'internautes.» (partager, passé composé)`, [`ont partagé`, `ont été partagées`, `sont partagé`], 1],
+          [`«Pauline s'est ___ couper les cheveux.»`, [`fait`, `faite`], 0],
+          [`«Ce plat ___ froid.» (on le mange froid)`, [`se mange`, `est mangé par`], 0]] },
+
+    { id: 'participe', g: 'verb', t: `Participe présent et gérondif`, es: `Participio presente y gerundio`, k: `participe present gerondif en ant etant ayant cause simultaneite`,
+      b: P(`Se forma con la raíz de <b>nous</b> + <b>-ant</b>: <i>nous parlons → parlant</i>. Irregulares: <i>étant, ayant, sachant</i>.`) +
+        T([`Forme`, `Uso`, `Exemple`], [
+            [`<b>Participe présent</b>`, `causa, o sustituye a «qui + verbo» (escrito)`, `Le projecteur étant en panne, la séance est annulée. Une photographe utilisant de vieux appareils.`],
+            [`<b>Gérondif</b> (en + -ant)`, `dos acciones a la vez, manera, condición`, `Elle peint en écoutant de la musique. On apprend en pratiquant.`]]) +
+        W(`el gérondif tiene el <b>mismo sujeto</b> que el verbo principal. Es invariable.`),
+      q: [[`Participio presente de «avoir»:`, [`avant`, `ayant`, `avoirant`], 1],
+          [`«Il s'est blessé ___ du ski.»`, [`en faisant`, `faisant`, `en fait`], 0],
+          [`«Le musée ___ fermé, nous sommes rentrés.»`, [`étant`, `en étant`, `été`], 0]] },
+
+    { id: 'imperatif', g: 'verb', t: `L'impératif`, es: `El imperativo`, k: `imperatif ordre conseil tu nous vous s pronom`,
+      b: P(`Solo tres personas: <b>tu, nous, vous</b>, sin pronombre sujeto: <i>Viens ! Allons-y ! Écoutez !</i>`) +
+        W(`los verbos en <b>-er</b> (y aller) pierden la <b>s</b> en la forma tu: <i>Parle ! Va !</i> Pero la recuperan ante y / en: <i>Vas-y ! Manges-en !</i>`) +
+        E([[`être → sois, soyons, soyez`, ``], [`avoir → aie, ayons, ayez`, ``], [`savoir → sache, sachons, sachez`, ``]]) +
+        P(`Pronombres: detrás en afirmativo (<i>Regarde-les</i>, <i>Dis-le à voix haute</i>), delante en negativo (<i>Ne les regarde pas</i>).`),
+      q: [[`Imperativo de «tu manges»:`, [`Manges !`, `Mange !`], 1],
+          [`«___ sage !» (tu, être)`, [`Sois`, `Es`, `Être`], 0],
+          [`«Finis-les !» en negativo:`, [`Ne finis-les pas !`, `Ne les finis pas !`], 1]] },
+
+    // ---------------- LA PHRASE ----------------
+    { id: 'interrogation', g: 'frase', t: `L'interrogation`, es: `Las preguntas: entonación, est-ce que, inversión`, k: `interrogation question inversion est ce que t intonation formel`,
+      b: T([`Registre`, `Structure`, `Exemple`], [
+            [`familiar`, `entonación que sube`, `Tu viens ? Tu vas où ?`],
+            [`estándar`, `<b>est-ce que</b>`, `Est-ce que tu viens ? Où est-ce que tu vas ?`],
+            [`formal`, `<b>inversión</b> verbo-sujeto`, `Viens-tu ? Où allez-vous ?`]]) +
+        H(`Inversión con un nombre`) +
+        E([[`L'IA peut-elle régler un conflit ?`, `nombre + verbo + pronombre`], [`Les managers savent-ils gérer leurs émotions ?`, ``]]) +
+        H(`La -t-`) +
+        P(`Entre dos vocales se añade <b>-t-</b>: <i>A-t-il… ? Parle-t-elle… ? Que se passe-t-il ? Pense-t-on… ?</i> Si el verbo ya termina en t o d, no: <i>Met-il ? Prend-il ? Est-elle ?</i>`),
+      q: [[`«___ des déplacements à prévoir ?»`, [`Y a-il`, `Y a-t-il`, `Y-a-t-il`], 1],
+          [`«___ le temps de vous écouter ?» (prendre)`, [`Prend-il`, `Prend-t-il`], 0],
+          [`Forma formal de «Le projet sera fini ?»:`, [`Le projet sera-t-il fini ?`, `Sera le projet fini ?`], 0]] },
+
+    { id: 'negation', g: 'frase', t: `La négation`, es: `La negación`, k: `negation ne pas plus jamais rien personne aucun pas encore deja encore`,
+      b: P(`La negación tiene dos partes alrededor del verbo conjugado: <b>ne … pas</b>. En el habla se omite a menudo el ne: <i>J'sais pas.</i>`) +
+        T([`Négation`, `Sentido`, `Exemple`], [
+            [`ne … plus`, `ya no`, `Il n'utilise plus de pinceaux.`], [`ne … jamais`, `nunca`, `Je ne mange jamais de viande.`],
+            [`ne … pas encore`, `todavía no`, `Les logiciels n'existaient pas encore.`], [`ne … rien / personne`, `nada / nadie`, `Je ne vois rien. Il n'y a personne.`],
+            [`ne … que`, `solo (= seulement)`, `Je ne mange que des produits locaux.`], [`ne … ni … ni`, `ni… ni`, `Il n'aime ni le thé ni le café.`]]) +
+        H(`Los contrarios`) +
+        E([[`encore ↔ ne… plus ; déjà ↔ ne… pas encore`, `Il travaille encore. ↔ Il ne travaille plus.`], [`Je n'ai pas encore fini. ↔ J'ai déjà fini.`, ``]]) +
+        W(`en tiempos compuestos, ne… pas rodea al <b>auxiliar</b>: <i>Je n'ai pas compris.</i> Pero <i>personne</i> va detrás del participio: <i>Je n'ai vu personne.</i>`),
+      q: [[`Contrario de «Il fait encore ses croquis»:`, [`Il ne fait pas encore ses croquis.`, `Il ne fait plus ses croquis.`], 1],
+          [`«Je n'ai ___ fini» (todavía no):`, [`plus`, `pas encore`, `jamais`], 1],
+          [`«Il ne boit que de l'eau» significa…`, [`no bebe agua`, `solo bebe agua`], 1]] },
+
+    { id: 'discours', g: 'frase', t: `Le discours rapporté au passé`, es: `El estilo indirecto`, k: `discours rapporte indirect concordance des temps il a dit que demander si ce que`,
+      b: P(`Con un verbo introductor en pasado (<i>il a dit, elle a expliqué</i>), los tiempos cambian:`) +
+        T([`Discours direct`, `Discours rapporté`], [
+            [`présent: « Je suis fatigué. »`, `imparfait: Il a dit qu'il était fatigué.`],
+            [`passé composé: « J'ai fini. »`, `plus-que-parfait: …qu'il avait fini.`],
+            [`futur: « Je viendrai. »`, `conditionnel: …qu'il viendrait.`],
+            [`impératif: « Viens ! »`, `de + infinitif: Il m'a dit de venir.`]]) +
+        H(`Las preguntas`) +
+        T([`Question`, `Discours rapporté`], [[`oui / non (est-ce que…)`, `Il m'a demandé <b>si</b> j'étais proche de ma famille.`], [`qu'est-ce que … ?`, `…<b>ce que</b> je cherchais.`], [`qu'est-ce qui … ?`, `…<b>ce qui</b> me passionnait.`], [`où, quand, comment…`, `…comment je m'imaginais dans 10 ans.`]]) +
+        R(`cambian también los posesivos y los marcadores de tiempo: <i>demain → le lendemain, hier → la veille</i>.`),
+      q: [[`« Je viendrai. » → Il a dit qu'il ___.`, [`viendra`, `viendrait`, `venait`], 1],
+          [`« Est-ce que tu viens ? » → Il m'a demandé ___ je venais.`, [`que`, `si`, `ce que`], 1],
+          [`« Qu'est-ce qui te plaît ? » → Il m'a demandé ___ me plaisait.`, [`ce qui`, `ce que`, `qu'est-ce qui`], 0]] },
+
+    { id: 'cause-consequence', g: 'frase', t: `Exprimer la cause et la conséquence`, es: `Causa y consecuencia`, k: `cause consequence parce que comme puisque grace a a cause de si bien que donc c'est pourquoi tellement que entrainer provoquer`,
+      b: H(`La cause`) +
+        T([`+ frase (indicatif)`, `+ nom`], [
+            [`parce que, car, puisque, comme (al principio), étant donné que, vu que`, `grâce à (positivo), à cause de (negativo), en raison de, suite à, à force de (+ inf.)`]]) +
+        E([[`Comme il pleuvait, on est restés.`, ``], [`grâce aux travaux / à cause du bruit`, `¡cuidado con las contracciones à + le = au, à + les = aux!`]]) +
+        H(`La conséquence`) +
+        T([`+ frase`, `Verbes + nom`], [[`donc, alors, si bien que, c'est pourquoi, par conséquent`, `entraîner, provoquer, conduire à, causer`]]) +
+        H(`Intensidad + consecuencia`) +
+        E([[`Il est si / tellement fatigué qu'il dort.`, `si / tellement + adjetivo`], [`Il y a tant de / tellement de bars qu'on ne sait pas lequel choisir.`, `tant de / tellement de + nombre`], [`Il travaille tant / tellement qu'il est épuisé.`, `verbo + tant / tellement`]]),
+      q: [[`«On a perdu ___ la pluie.»`, [`grâce à`, `à cause de`, `parce que`], 1],
+          [`«Il y a ___ de monde qu'on ne voit rien.»`, [`si`, `tellement`, `tant que`], 1],
+          [`«Le tourisme de masse ___ la hausse des loyers.»`, [`entraîne`, `si bien que`, `c'est pourquoi`], 0]] },
+
+    { id: 'but', g: 'frase', t: `Exprimer le but`, es: `La finalidad`, k: `but pour que afin que pour afin de de crainte que de peur que de maniere a ce que dans l'espoir`,
+      b: T([`Mismo sujeto`, `Sujeto diferente (+ subjonctif)`], [
+            [`pour / afin de + infinitif`, `pour que / afin que`],
+            [`de peur de / de crainte de + inf.`, `de peur que / de crainte que (+ ne)`],
+            [`de manière à + inf.`, `de manière à ce que / de façon à ce que`]]) +
+        E([[`Je travaille pour gagner ma vie.`, `mismo sujeto: infinitivo`], [`Je parle lentement pour que tu comprennes.`, `otro sujeto: subjuntivo`], [`Il a interdit le casino de crainte qu'il ne puisse plus s'arrêter.`, `ne expletivo (no niega)`]]) +
+        W(`<b>dans l'espoir que</b> va con <b>indicativo</b> (futuro): <i>dans l'espoir qu'ils grandiront sans stéréotypes</i>.`),
+      q: [[`«Je t'explique ___ tu comprennes.»`, [`pour`, `pour que`, `afin de`], 1],
+          [`«Il étudie ___ réussir.»`, [`pour`, `pour que`], 0],
+          [`«Pour que la société ___ inclusive…»`, [`devient`, `devienne`, `deviendra`], 1]] },
+
+    { id: 'concession', g: 'frase', t: `Concession et opposition`, es: `Concesión y oposición`, k: `concession opposition bien que quoique malgre avoir beau meme si pourtant cependant alors que en revanche par contre`,
+      b: T([`Expression`, `Construcción`, `Exemple`], [
+            [`<b>bien que, quoique</b>`, `+ subjonctif`, `Bien qu'il soit riche, il vit simplement.`],
+            [`<b>même si</b>`, `+ indicatif`, `Même si c'est cher, j'achète bio.`],
+            [`<b>malgré</b>`, `+ nom`, `Malgré la pluie, on sort.`],
+            [`<b>avoir beau</b>`, `+ infinitif`, `Ils ont beau manifester, personne ne les écoute.`],
+            [`<b>quand même, pourtant, cependant, il n'empêche que</b>`, `conectores`, `C'est cher, mais j'en achète quand même.`]]) +
+        H(`L'opposition (dos hechos contrarios)`) +
+        E([[`alors que, tandis que`, `Elle a raté son plat alors que la recette était simple.`], [`en revanche, par contre, au contraire`, `Je ne mange pas de viande. Par contre, j'adore le poisson.`]]) +
+        W(`«malgré que» se considera incorrecto: di <b>bien que</b> o <b>malgré</b> + nombre.`),
+      q: [[`«Bien qu'il ___ tard, on continue.»`, [`est`, `soit`, `sera`], 1],
+          [`«___ la toxicité des pesticides, on les utilise.»`, [`Malgré`, `Bien que`, `Même si`], 0],
+          [`«Ils ___ beau protester, rien ne change.»`, [`sont`, `ont`, `font`], 1]] },
+
+    { id: 'condition', g: 'frase', t: `Exprimer la condition`, es: `La condición`, k: `condition si a condition que a moins que sauf si au cas ou en cas de pourvu que`,
+      b: T([`Expression`, `Construcción`, `Exemple`], [
+            [`<b>si</b>`, `+ indicatif (ver «Si + hypothèse»)`, `Si tu viens, on ira au théâtre.`],
+            [`<b>sauf si</b>`, `+ indicatif`, `J'achète ma place, sauf si c'est complet.`],
+            [`<b>au cas où</b>`, `+ conditionnel`, `Au cas où il pleuvrait, prends un parapluie.`],
+            [`<b>à condition que, à moins que, pourvu que</b>`, `+ subjonctif`, `Je viens à condition que les places ne soient pas chères.`],
+            [`<b>à condition de, à moins de</b>`, `+ infinitif`, `à condition de finir tôt`],
+            [`<b>en cas de</b>`, `+ nom`, `Appelle-moi en cas de problème.`]]),
+      q: [[`«Au cas où il ___, appelle-moi.»`, [`pleut`, `pleuvrait`, `pleuve`], 1],
+          [`«Je viens à condition que tu ___ là.»`, [`es`, `sois`, `serais`], 1],
+          [`«Je t'appelle ___ problème.»`, [`en cas de`, `au cas où`, `sauf si`], 0]] },
+
+    // ---------------- PIÈGES ----------------
+    { id: 'faux-amis', g: 'err', t: `Faux amis et erreurs fréquentes`, es: `Falsos amigos y errores típicos`, k: `faux amis erreur hispanophone espagnol attention`,
+      b: T([`Mot français`, `Significa`, `No significa`], [
+            [`la carte`, `el mapa, la tarjeta, la carta (menú, naipe)`, `la carta (correo) = la lettre`],
+            [`constipé`, `estreñido`, `resfriado = enrhumé`],
+            [`embarrassé`, `incómodo, avergonzado`, `embarazada = enceinte`],
+            [`la salade`, `la lechuga / ensalada`, ``],
+            [`une entrée`, `el primer plato (y la entrada)`, `el plato principal = le plat`],
+            [`attendre`, `esperar`, `atender = s'occuper de`],
+            [`la librairie`, `la librería`, `la biblioteca = la bibliothèque`],
+            [`sensible`, `sensible (emocional)`, `sensato = raisonnable`]]) +
+        H(`Errores típicos`) +
+        E([[`J'ai 30 ans (no «je suis 30 ans»)`, `la edad va con avoir`], [`Je pense à toi (no «je pense en toi»)`, ``], [`Il y a deux ans (hace dos años)`, `no «il fait deux ans»`], [`Je suis d'accord (no «j'ai d'accord»)`, ``], [`Le mardi, je vais au sport.`, `los martes (sin «les mardis»)`]]),
+      q: [[`«Estoy resfriado» se dice…`, [`Je suis constipé.`, `Je suis enrhumé.`], 1],
+          [`«Tengo 40 años»:`, [`Je suis 40 ans.`, `J'ai 40 ans.`], 1],
+          [`«Hace dos años»:`, [`Il fait deux ans.`, `Il y a deux ans.`], 1]] },
+    ];
+
+    // ===== INTERFÍCIE =====
+    const $ = id => document.getElementById(id);
+    const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/·/g, '');
+    const strip = h => h.replace(/<[^>]+>/g, ' ');
+    const gName = g => (GROUPS.find(x => x[0] === g) || ['', ''])[1];
+    let DONE = {};
+    try { DONE = JSON.parse(localStorage.getItem('fr-gram-done') || '{}'); } catch (e) {}
+    const saveDone = () => { try { localStorage.setItem('fr-gram-done', JSON.stringify(DONE)); } catch (e) {} };
+    let cur = null;
+
+    // Voix française
+    let voice = null;
+    function pickVoice() { try { voice = speechSynthesis.getVoices().find(v => /^fr-FR/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^fr/i.test(v.lang)) || null; } catch (e) {} }
+    try { pickVoice(); speechSynthesis.addEventListener('voiceschanged', pickVoice); } catch (e) {}
+    function speak(t) {
+        try {
+            speechSynthesis.cancel();
+            const u = new SpeechSynthesisUtterance(t.replace(/[→\/]/g, ', '));
+            u.lang = 'fr-FR'; u.rate = 0.85; if (voice) u.voice = voice;
+            speechSynthesis.speak(u);
+        } catch (e) {}
+    }
+
+    function setView(v) {
+        $('grIndex').style.display = v === 'index' ? '' : 'none';
+        $('grPrintPanel').style.display = v === 'print' ? '' : 'none';
+        $('grTopic').style.display = v === 'topic' ? '' : 'none';
+        $('grIndexBtn').classList.toggle('lb-primary', v === 'index');
+        $('grPrintBtn').classList.toggle('lb-primary', v === 'print');
+    }
+
+    // ----- Índex -----
+    function renderIndex(filter) {
+        const f = norm(filter).trim();
+        let n = 0, html = '';
+        GROUPS.forEach(([g, name]) => {
+            const list = TOPICS.filter(t => t.g === g && (!f || norm(t.t + ' ' + t.es + ' ' + t.k + ' ' + (f.length > 2 ? strip(t.b) : '')).includes(f)));
+            if (!list.length) return;
+            html += '<div class="lb-idx-group">' + name + '</div>';
+            list.forEach(t => {
+                n++;
+                const num = TOPICS.indexOf(t) + 1;
+                html += '<button class="gr-idx-item" type="button" data-id="' + t.id + '">' +
+                    '<span class="lb-idx-id">' + num + '</span><span class="gr-idx-txt"><span class="lb-idx-name">' + t.t + '</span>' +
+                    '<span class="gr-idx-es">' + t.es + '</span></span>' + (DONE[t.id] ? '<span class="gr-done">✓</span>' : '') + '<span class="gr-arrow">›</span></button>';
+            });
+        });
+        if (!n) html = '<p class="lb-res-head">Aucun thème trouvé pour «' + filter + '». Essayez un autre mot (en français ou en espagnol).</p>';
+        else if (f) html = '<p class="lb-res-head">' + n + ' thème' + (n > 1 ? 's' : '') + ' trouvé' + (n > 1 ? 's' : '') + '</p>' + html;
+        $('grIndex').innerHTML = html;
+        const done = TOPICS.filter(t => DONE[t.id]).length;
+        $('grProg').textContent = done + ' / ' + TOPICS.length + ' thèmes révisés';
+    }
+
+    // ----- Tema -----
+    function quizHtml(t, printMode) {
+        return '<div class="gr-quiz"><div class="gr-quiz-t">🎯 Vérifiez</div>' + t.q.map((q, i) =>
+            '<div class="gr-q" data-q="' + i + '"><div class="gr-q-t">' + (i + 1) + '. ' + q[0] + '</div><div class="lb-opts">' +
+            q[1].map((o, j) => printMode ? '<span class="lb-opt">' + String.fromCharCode(97 + j) + ') ' + o + '</span>'
+                : '<button class="lb-opt" type="button" data-o="' + j + '">' + o + '</button>').join('') + '</div></div>').join('') + '</div>';
+    }
+    function topicHtml(t, printMode) {
+        const num = TOPICS.indexOf(t) + 1;
+        return '<div class="gr-topic-head"><div class="lb-lesson-sub">' + gName(t.g) + ' · Thème ' + num + '</div>' +
+            '<div class="lb-lesson-title">' + t.t + '</div><div class="lb-lesson-goal">' + t.es + '</div></div>' +
+            '<div class="gr-body">' + t.b + '</div>';
+    }
+    function openTopic(id, scroll) {
+        const t = TOPICS.find(x => x.id === id); if (!t) return;
+        cur = t;
+        const i = TOPICS.indexOf(t), prev = TOPICS[i - 1], next = TOPICS[i + 1];
+        $('grTopic').innerHTML =
+            '<div class="gr-nav"><button class="lb-back" type="button" data-act="index">← Index</button>' +
+            '<button class="lb-btn" type="button" data-act="print1">🖨️ Imprimer ce thème</button></div>' +
+            '<div class="lb-card gr-card">' + topicHtml(t) + quizHtml(t) + '<div class="gr-qres" id="grQres"></div></div>' +
+            '<div class="gr-pn">' + (prev ? '<button class="lb-btn" type="button" data-go="' + prev.id + '">‹ ' + prev.t + '</button>' : '<span></span>') +
+            (next ? '<button class="lb-btn lb-primary" type="button" data-go="' + next.id + '">' + next.t + ' ›</button>' : '') + '</div>';
+        $('grTopic').querySelectorAll('.gr-ca').forEach(el => { el.title = 'Toca per escoltar'; });
+        setView('topic');
+        try { localStorage.setItem('fr-gram-last', id); } catch (e) {}
+        if (scroll !== false) $('tab-grammaire').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function answer(btn) {
+        const qEl = btn.closest('.gr-q'); if (!qEl || qEl.dataset.ans) return;
+        const qi = +qEl.dataset.q, oi = +btn.dataset.o, ok = cur.q[qi][2];
+        qEl.dataset.ans = oi === ok ? 'ok' : 'bad';
+        qEl.querySelectorAll('.lb-opt').forEach(b => { b.disabled = true; if (+b.dataset.o === ok) b.classList.add('ok'); });
+        if (oi !== ok) btn.classList.add('bad');
+        const all = $('grTopic').querySelectorAll('.gr-q'), ans = [...all].filter(q => q.dataset.ans);
+        if (ans.length === all.length) {
+            const good = ans.filter(q => q.dataset.ans === 'ok').length;
+            $('grQres').innerHTML = (good === all.length ? '🎉 Parfait ! ' : good ? '👍 ' : '💪 ') + good + ' / ' + all.length + ' bonnes réponses' +
+                ' <button class="lb-btn" type="button" data-act="retry">🔄 Recommencer</button>';
+            if (good === all.length) { DONE[cur.id] = 1; saveDone(); }
+        }
+    }
+
+    // ----- Impressió per temes -----
+    function renderPrintPanel() {
+        let html = '<p class="lb-intro" style="display:block">Cochez les thèmes à imprimer : un bloc entier ou des thèmes séparés.</p>' +
+            '<div class="gr-pr-opts"><label><input type="checkbox" id="grPrQuiz" checked> Inclure les questions de révision (solutions à la fin)</label>' +
+            '<label><input type="checkbox" id="grPrBreak"> Chaque thème sur une nouvelle page</label><label>Marges du papier : <select id="grPrMargin" class="gr-sel"><option value="normal">Normales (2 cm)</option><option value="wide">Larges pour classeur (gauche 3 cm)</option><option value="narrow">Étroites (1,2 cm)</option></select></label></div>' +
+            '<div class="lb-actions"><button class="lb-btn" type="button" data-act="all">☑️ Tous</button><button class="lb-btn" type="button" data-act="none">⬜ Aucun</button></div>';
+        GROUPS.forEach(([g, name]) => {
+            html += '<div class="gr-pr-group"><label class="gr-pr-gl"><input type="checkbox" data-group="' + g + '"> ' + name + '</label>';
+            TOPICS.filter(t => t.g === g).forEach(t => {
+                html += '<label class="gr-pr-item"><input type="checkbox" data-topic="' + t.id + '"> ' + (TOPICS.indexOf(t) + 1) + '. ' + t.t + ' <span class="gr-idx-es">— ' + t.es + '</span></label>';
+            });
+            html += '</div>';
+        });
+        html += '<div class="lb-actions"><button class="lb-btn lb-primary" type="button" data-act="printsel">🖨️ Imprimer la sélection (<span id="grPrN">0</span>)</button></div>';
+        $('grPrintPanel').innerHTML = html;
+    }
+    function syncPrint() {
+        const panel = $('grPrintPanel');
+        GROUPS.forEach(([g]) => {
+            const boxes = [...panel.querySelectorAll('input[data-topic]')].filter(b => TOPICS.find(t => t.id === b.dataset.topic).g === g);
+            const gb = panel.querySelector('input[data-group="' + g + '"]'), c = boxes.filter(b => b.checked).length;
+            gb.checked = c === boxes.length; gb.indeterminate = c > 0 && c < boxes.length;
+        });
+        $('grPrN').textContent = panel.querySelectorAll('input[data-topic]:checked').length;
+    }
+    function doPrint(ids, withQuiz, pageBreak) {
+        if (!ids.length) { alertBox('Cochez au moins un thème à imprimer.'); return; }
+        const list = TOPICS.filter(t => ids.includes(t.id));
+        let html = '<div class="gr-pr-title">Apprends le français · Grammaire</div><div class="gr-pr-sub">' +
+            (list.length === 1 ? list[0].t : list.length + ' thèmes : ' + list.map(t => (TOPICS.indexOf(t) + 1) + '. ' + t.t).join(' · ')) + '</div>';
+        list.forEach((t, i) => {
+            html += '<section class="gr-pr-topic' + (pageBreak && i ? ' gr-pr-break' : '') + '">' + topicHtml(t, true) + (withQuiz ? quizHtml(t, true) : '') + '</section>';
+        });
+        if (withQuiz) {
+            html += '<section class="gr-pr-sol"><div class="gr-quiz-t">✅ Solutions</div>' + list.map(t =>
+                '<div><b>' + (TOPICS.indexOf(t) + 1) + '. ' + t.t + ':</b> ' + t.q.map((q, i) => (i + 1) + String.fromCharCode(97 + q[2]) + ') ' + q[1][q[2]]).join(' · ') + '</div>').join('') + '</section>';
+        }
+        $('grPrint').innerHTML = html;
+        let m = 'normal'; try { m = localStorage.getItem('fr-gram-margin') || 'normal'; } catch (x) {}
+        const M = { normal: '20mm 18mm 20mm 18mm', wide: '22mm 18mm 22mm 30mm', narrow: '12mm' }[m] || '20mm 18mm';
+        let st = $('grPageStyle');
+        if (!st) { st = document.createElement('style'); st.id = 'grPageStyle'; document.head.appendChild(st); }
+        st.textContent = '@media print { @page { size: A4 portrait; margin: ' + M + '; } }';
+        document.body.classList.add('gr-printing');
+        setTimeout(() => window.print(), 80);
+    }
+    function alertBox(msg) {
+        const el = $('grMsg'); el.textContent = msg; el.style.display = 'block';
+        clearTimeout(alertBox.t); alertBox.t = setTimeout(() => { el.style.display = 'none'; }, 2500);
+    }
+    window.addEventListener('afterprint', () => { document.body.classList.remove('gr-printing'); const st = $('grPageStyle'); if (st) st.remove(); });
+
+    // ----- Esdeveniments -----
+    let ready = false;
+    function init() {
+        renderIndex('');
+        renderPrintPanel();
+        try { const m = localStorage.getItem('fr-gram-margin'); if (m) $('grPrMargin').value = m; } catch (x) {}
+        $('grSearch').addEventListener('input', e => { setView('index'); renderIndex(e.target.value); });
+        $('grIndexBtn').addEventListener('click', () => { $('grSearch').value = ''; renderIndex(''); setView('index'); });
+        $('grPrintBtn').addEventListener('click', () => { setView('print'); syncPrint(); });
+        $('grIndex').addEventListener('click', e => { const b = e.target.closest('.gr-idx-item'); if (b) openTopic(b.dataset.id); });
+        $('grTopic').addEventListener('click', e => {
+            const go = e.target.closest('[data-go]'); if (go) return openTopic(go.dataset.go);
+            const act = e.target.closest('[data-act]');
+            if (act) {
+                if (act.dataset.act === 'index') { renderIndex($('grSearch').value); setView('index'); }
+                else if (act.dataset.act === 'print1') doPrint([cur.id], true, false);
+                else if (act.dataset.act === 'retry') openTopic(cur.id, false);
+                return;
+            }
+            const opt = e.target.closest('button.lb-opt'); if (opt) return answer(opt);
+            const ca = e.target.closest('.gr-ca'); if (ca) speak(ca.textContent);
+        });
+        $('grPrintPanel').addEventListener('change', e => {
+            if (e.target.id === 'grPrMargin') { try { localStorage.setItem('fr-gram-margin', e.target.value); } catch (x) {} return; }
+            const g = e.target.dataset.group;
+            if (g) $('grPrintPanel').querySelectorAll('input[data-topic]').forEach(b => { if (TOPICS.find(t => t.id === b.dataset.topic).g === g) b.checked = e.target.checked; });
+            syncPrint();
+        });
+        $('grPrintPanel').addEventListener('click', e => {
+            const act = e.target.closest('[data-act]'); if (!act) return;
+            const boxes = $('grPrintPanel').querySelectorAll('input[data-topic]');
+            if (act.dataset.act === 'all') boxes.forEach(b => b.checked = true);
+            else if (act.dataset.act === 'none') boxes.forEach(b => b.checked = false);
+            else if (act.dataset.act === 'printsel') {
+                return doPrint([...boxes].filter(b => b.checked).map(b => b.dataset.topic), $('grPrQuiz').checked, $('grPrBreak').checked);
+            }
+            syncPrint();
+        });
+        setView('index');
+    }
+    window.renderGramatica = function () { if (!ready) { ready = true; init(); } };
+    window.gramPrintCurrent = function () {
+        if (!ready) return window.print();
+        if ($('grTopic').style.display !== 'none' && cur) doPrint([cur.id], true, false);
+        else { setView('print'); syncPrint(); alertBox('Choisissez les thèmes et appuyez sur «Imprimer la sélection».'); }
+    };
+    window.gramPrintCurrent = window.gramPrintCurrent;
+})();
+function showTab(id, btn) {
+  document.querySelectorAll('main > .section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+  document.getElementById(id).classList.add('active');
+  if (id === 'tab-grammaire') renderGramatica();
+  document.body.classList.remove('gr-printing');
+  try { history.replaceState(null, '', id === 'tab-grammaire' ? '#grammaire' : '#'); } catch (e) {}
+}
+if ((location.hash || '').toLowerCase() === '#grammaire') showTab('tab-grammaire');
+function printFab() {
+  if (document.getElementById('tab-grammaire').classList.contains('active')) gramPrintCurrent(); else lbPrint();
+}
+</script>
 </body>
 </html>
